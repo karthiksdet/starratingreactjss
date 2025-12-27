@@ -1,17 +1,19 @@
-.container{
+.container {
   text-align: center;
   margin-top: 80px;
-  font-family: arial, sans-serif;
+  font-family: Arial, sans-serif;
 }
-.stars{
-  font-size: 40px;
 
+.stars {
+  font-size: 40px;
 }
-.star{
+
+.star {
   cursor: pointer;
   color: #ccc;
-  transistion: color 0.2s;
+  transition: color 0.2s;
 }
-.starfilled{
+
+.star.filled {
   color: gold;
 }
